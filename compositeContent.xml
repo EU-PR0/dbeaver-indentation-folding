@@ -4,11 +4,11 @@
     type='org.eclipse.equinox.internal.p2.metadata.repository.CompositeMetadataRepository'
     version='1.0.0'>
   <properties size='3'>
-    <property name='p2.timestamp' value='1792659915683'/>
+    <property name='p2.timestamp' value='1798199507944'/>
     <property name='p2.compressed' value='true'/>
     <property name='p2.atomic.composite.loading' value='true'/>
   </properties>
-  <children size='7'>
+  <children size='8'>
     <child location="releases/1.0.1/"/>
     <child location="releases/1.0.2/"/>
     <child location="releases/1.1.0/"/>
@@ -16,5 +16,6 @@
     <child location="releases/1.1.2/"/>
     <child location="releases/1.2.0/"/>
     <child location="releases/1.2.1/"/>
+    <child location="releases/1.2.2/"/>
   </children>
 </repository>
