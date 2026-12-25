@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.2
+
+- Added DBeaver Community 26.2.4, 26.2.5, 26.2.5.2, 26.3.0 and 26.3.1 to the compatibility matrix.
+- Extended the model range through 2.0.53.x and the SQL editor range through 1.0.193.x after checking the SQL editor and Source viewer APIs.
+- Updated the build to JDK 25 and Eclipse 2026-12 for DBeaver 26.3.1. The plug-in still targets Java 21.
+- Added checks for the packaged bytecode, p2 selector and DBeaver dependency ranges before publication.
+
 ## 1.2.1
 
 - Added verified compatibility with DBeaver Community 26.2.3 (published 2026-10-18).

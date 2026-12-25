@@ -71,6 +71,11 @@ The implementation bundle remains intentionally constrained by DBeaver OSGi bund
 - DBeaver Community 26.2.1
 - DBeaver Community 26.2.2
 - DBeaver Community 26.2.3
+- DBeaver Community 26.2.4
+- DBeaver Community 26.2.5
+- DBeaver Community 26.2.5.2
+- DBeaver Community 26.3.0
+- DBeaver Community 26.3.1
 
 See [`COMPATIBILITY.md`](COMPATIBILITY.md) for the implementation matrix and selector behavior.
 
@@ -93,6 +98,7 @@ The GitHub Pages site is a p2 **composite repository**:
     ├── 1.1.2/
     ├── 1.2.0/
     ├── 1.2.1/
+    ├── 1.2.2/
     └── ...
 ```
 
@@ -102,7 +108,7 @@ Every published version remains available. DBeaver/Eclipse p2 automatically reso
 
 Requirements:
 
-- JDK 21
+- JDK 25 for the build. The plug-in targets Java 21 for older DBeaver installations.
 - Maven 3.9+
 - Internet access to DBeaver/Eclipse p2 repositories
 
@@ -120,7 +126,7 @@ repository/target/repository/
 
 ## Release
 
-1. Update project versions (for example `1.2.2-SNAPSHOT` / `1.2.2.qualifier`).
+1. Update project versions (for example `1.2.3-SNAPSHOT` / `1.2.3.qualifier`).
 2. Set `RELEASE_VERSION` to the same semantic version.
 3. Commit and push to `main`. The release workflow builds and publishes that version automatically.
 
